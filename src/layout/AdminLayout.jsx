@@ -78,7 +78,6 @@ export default function AdminLayout() {
                         <div className="list-group-item text-uppercase text-secondary small">Utama</div>
                         <NavLink to="/admin" end className="list-group-item list-group-item-action">Dashboard</NavLink>
                         <NavLink to="/admin/jembatan" className="list-group-item list-group-item-action">Jembatan</NavLink>
-                        <NavLink to="/admin/monitoring" className="list-group-item list-group-item-action">Monitoring</NavLink>
 
                         <div className="list-group-item text-uppercase text-secondary small">Konfigurasi</div>
                         <NavLink to="/admin/users" className="list-group-item list-group-item-action">Pengguna</NavLink>
@@ -101,7 +100,6 @@ export default function AdminLayout() {
                         <div className="section-label">Utama</div>
                         <NavLink to="/admin" end className="nav-link">Dashboard</NavLink>
                         <NavLink to="/admin/jembatan" className="nav-link">Jembatan</NavLink>
-                        <NavLink to="/admin/monitoring" className="nav-link">Monitoring</NavLink>
 
                         <div className="section-label">Konfigurasi</div>
                         <NavLink to="/admin/users" className="nav-link">Pengguna</NavLink>

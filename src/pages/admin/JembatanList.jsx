@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { getAuth } from "@/lib/auth";
+import { slugifyNama } from "@/lib/slug";
 
 export default function JembatanList() {
   const [rows, setRows] = useState([]);
@@ -171,6 +172,14 @@ export default function JembatanList() {
                       <td>{mapKec[String(r.kecamatan_id)] || "-"}</td>
                       <td>{mapKel[String(r.kelurahan_id)] || "-"}</td>
                       <td className="text-end">
+                      <Link
+                        to={`/admin/jembatan/${slugifyNama(r.nama)}/docs`}
+                        state={{ id: r.id, nama: r.nama }}
+                        className="btn btn-sm btn-outline-success me-1"
+                        title="Dokumen"
+                      >
+                        Monitoring
+                      </Link>
                         <Link
                           to={`/admin/jembatan/${r.id}/edit`}
                           state={{ record: r }}
